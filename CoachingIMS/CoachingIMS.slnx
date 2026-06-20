@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/CoachingIMS.API/CoachingIMS.API.csproj" />
+    <Project Path="src/CoachingIMS.Application/CoachingIMS.Application.csproj" />
+    <Project Path="src/CoachingIMS.Domain/CoachingIMS.Domain.csproj" />
+    <Project Path="src/CoachingIMS.Infrastructure/CoachingIMS.Infrastructure.csproj" />
+  </Folder>
+</Solution>
